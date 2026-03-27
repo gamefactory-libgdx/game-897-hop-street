@@ -1,0 +1,36 @@
+{
+  "title": "Hop Street",
+  "orientation": "portrait",
+  "collectible": "coins",
+  "shopType": "character_skins",
+  "shopHint": "6 character skins (e.g. Frog, Duck, Cat, Robot, Wizard, Penguin). Earn coins on every tile crossed.",
+  "genre": "endless-crosser",
+  "mechanic": "swipe",
+  "description": "Swipe to hop tiles. Four zones in sequence: Suburbs, Highway, River, Train Yard. Each zone has unique hazards. Score = tiles crossed. Characters unlock at milestones.",
+  "screens": [
+    "MainMenuScreen",
+    "CharacterSelectScreen",
+    "GameScreen",
+    "ZoneTransitionScreen",
+    "GameOverScreen",
+    "LeaderboardScreen",
+    "AchievementsScreen",
+    "ShopScreen",
+    "SettingsScreen",
+    "HowToPlayScreen"
+  ],
+  "slug": "hop-street",
+  "archetype": "crossy-road",
+  "buttonStyle": "rounded",
+  "font1": "YosterIsland.ttf",
+  "font2": "GaliverSans.ttf",
+  "colors": {
+    "primary": "#FF7043",
+    "accent": "#FFCA28",
+    "bg": "#2E7D32",
+    "text": "#FFFFFF"
+  },
+  "gameId": "game-897-hop-street",
+  "gamePath": "/home/kaliuzhnyi/asocity/projects/game-897-hop-street",
+  "packageName": "com.hopstreet000897.app5818"
+}
