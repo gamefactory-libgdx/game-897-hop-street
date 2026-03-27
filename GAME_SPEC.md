@@ -1,0 +1,1 @@
+The GDD content appears to be missing — it shows `Error: Reached max turns (1)` instead of actual game design content. Could you paste the GDD text directly in your message?

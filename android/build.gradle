@@ -9,7 +9,7 @@ apply plugin: 'com.android.application'
 
 
 android {
-  namespace = "com.factory.template"
+  namespace = "com.hopstreet000897.app5818"
   compileSdk = 35
   buildToolsVersion "35.0.0"
   sourceSets {
@@ -32,7 +32,7 @@ android {
 		}
   }
   defaultConfig {
-    applicationId 'com.factory.template'
+    applicationId 'com.hopstreet000897.app5818'
     minSdkVersion 26
     targetSdkVersion 35
     versionCode 1

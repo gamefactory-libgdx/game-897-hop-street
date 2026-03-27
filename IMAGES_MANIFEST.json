@@ -1,0 +1,18 @@
+{
+  "generated": [
+    "icon_512.png",
+    "ui/main_menu.png",
+    "ui/character_select.png",
+    "ui/game_screen.png",
+    "ui/zone_transition.png",
+    "ui/game_over.png",
+    "ui/leaderboard.png",
+    "ui/achievements.png",
+    "ui/shop.png",
+    "ui/settings.png",
+    "ui/how_to_play.png",
+    "feature_banner.png"
+  ],
+  "failed": [],
+  "total_tokens": 27684
+}

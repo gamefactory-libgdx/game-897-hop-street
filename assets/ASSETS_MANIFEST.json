@@ -1,0 +1,74 @@
+{
+  "archetype": "crossy-road",
+  "selection": {
+    "sprites/character": {
+      "pack": "Sprout-Lands-Sprites-Basic-pack-characters",
+      "source": "itch",
+      "path": "tilesets/top-down/generic/Sprout-Lands-Sprites-Basic-pack",
+      "type": "character",
+      "theme": [
+        "nature"
+      ],
+      "png_count": 6
+    },
+    "sprites/tileset": {
+      "pack": "free-tropical-medieval-city-2d-tileset",
+      "source": "craftpix",
+      "path": "tilesets/top-down/fantasy/free-tropical-medieval-city-2d-tileset",
+      "type": "tileset",
+      "theme": [
+        "fantasy",
+        "urban",
+        "tropical",
+        "medieval"
+      ],
+      "png_count": 193
+    },
+    "sprites/ui": {
+      "pack": "desert-shooter-pack-interface",
+      "source": "kenney",
+      "path": "backgrounds/desert/desert-shooter-pack",
+      "type": "ui",
+      "theme": [
+        "desert",
+        "nature"
+      ],
+      "png_count": 200
+    },
+    "backgrounds/menu": {
+      "pack": "ocean-and-clouds-free-pixel-art-backgrounds",
+      "source": "craftpix",
+      "path": "tilesets/side/ocean/ocean-and-clouds-free-pixel-art-backgrounds",
+      "type": "background",
+      "theme": [
+        "nature",
+        "ocean",
+        "pirate"
+      ],
+      "png_count": 6
+    },
+    "backgrounds/game": {
+      "pack": "free-winter-nature-pixel-game-backgrounds",
+      "source": "craftpix",
+      "path": "tilesets/side/snow/free-winter-nature-pixel-game-backgrounds",
+      "type": "background",
+      "theme": [
+        "nature",
+        "snow",
+        "winter"
+      ],
+      "png_count": 10
+    }
+  },
+  "buttons": {
+    "color": "Red",
+    "files": [
+      "button_rectangle_depth_gradient.png",
+      "button_rectangle_depth_flat.png",
+      "button_round_depth_gradient.png",
+      "button_round_depth_flat.png",
+      "star.png",
+      "star_outline.png"
+    ]
+  }
+}
